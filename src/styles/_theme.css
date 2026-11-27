@@ -1,0 +1,31 @@
+@theme {
+  --color-app-red: #e0130b;
+  --color-app-black: #2f2f2f;
+  --color-app-gray: #5c5c5c;
+  --color-app-light-gray: #eaeaea;
+
+  --animate-top-right-arrow: top-right-arrow 1s ease infinite alternate both;
+
+  @keyframes top-right-arrow {
+    0% {
+      left: 0px;
+      bottom: 0px;
+    }
+    5% {
+      left: 0px;
+      bottom: 0px;
+    }
+    /* 95% {
+      left: 10px;
+      bottom: 10px;
+    } */
+    100% {
+      left: 10px;
+      bottom: 10px;
+    }
+  }
+}
+
+@utility writing-mode-* {
+  writing-mode: --value('horizontal-tb', 'vertical-rl', 'vertical-lr');
+}

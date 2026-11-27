@@ -1,0 +1,23 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: consortium-web-dev
+    restart: always
+    environment:
+      - NODE_ENV=production
+    ports:
+      - '3002:3000'
+    volumes:
+      - ./:/app/
+      - /app/node_modules
+    networks:
+      - consortium-dev-net
+volumes:
+  consortium-data:
+    driver: local
+
+networks:
+  consortium-dev-net:
+    driver: bridge

@@ -1,0 +1,35 @@
+.shadowTitle {
+  -webkit-text-stroke: 15px white;
+  -webkit-text-fill-color: transparent;
+  text-stroke: 8px white;
+  text-fill-color: transparent;
+  /* text-shadow: 0 4px 1px rgba(255, 0, 0, 0.2); */
+  filter: drop-shadow(0 4px 0 rgba(255, 0, 0, 0.2));
+}
+
+.consortiumYPad {
+  padding-top: 180px;
+  padding-bottom: 180px;
+}
+
+.consortiumDetailPad {
+  padding: 40px 20px;
+}
+
+@media (min-width: 640px) {
+}
+@media (min-width: 768px) {
+}
+@media (min-width: 1024px) {
+}
+@media (min-width: 1280px) {
+}
+@media (min-width: 1536px) {
+  .consortiumYPad {
+    padding-top: 132px;
+    padding-bottom: 132px;
+  }
+  .consortiumDetailPad {
+    padding: 98px;
+  }
+}

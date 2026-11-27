@@ -1,0 +1,40 @@
+/* @import "./_css-reset.css"; */
+
+@import 'tailwindcss';
+
+@import './_scroll-bar.css';
+
+@import './_custom-class.css';
+
+@import './_responsive.css';
+
+@import './_theme.css';
+
+@import './_footer.css';
+
+* {
+  font-family: 'Noto Sans';
+}
+
+/* Prevent scrolling on da-nang page until map section */
+body:has([data-page='da-nang']) {
+  overflow: hidden;
+  background-color: #064470;
+}
+
+body:has([data-page='da-nang'][data-allow-scroll='true']) {
+  overflow-y: auto;
+}
+
+main:has([data-page='da-nang']) {
+  background-color: #064470;
+}
+
+.inset-values {
+  inset: var(--scroll-to-top-button-inset) !important;
+}
+
+/* Marker hover toggle via parent class */
+.map-markers-disabled .map-marker-container {
+  pointer-events: none !important;
+}

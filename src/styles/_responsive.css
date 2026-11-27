@@ -1,0 +1,45 @@
+:root {
+  --x-pad: 16px;
+  --y-pad: 200px;
+  --x-pad-small: 16px;
+  --header-x-pad: 16px;
+}
+@media (min-width: 640px) {
+}
+@media (min-width: 768px) {
+}
+@media (min-width: 1024px) {
+}
+@media (min-width: 1280px) {
+  :root {
+    --y-pad: 320px;
+  }
+}
+@media (min-width: 1536px) {
+  :root {
+    --x-pad: 390px;
+    --y-pad: 320px;
+    --x-pad-small: 190px;
+    --header-x-pad: 90px;
+  }
+}
+.x-pad {
+  padding-left: clamp(1rem, 25.27vw - 5.95rem, 24.38rem);
+  padding-right: clamp(1rem, 25.27vw - 5.95rem, 24.38rem);
+}
+/* .y-pad {
+  padding-top: var(--y-pad);
+  padding-bottom: var(--y-pad);
+} */
+.y-pad {
+  padding-top: var(--y-pad);
+  padding-bottom: var(--y-pad);
+}
+.x-pad-small {
+  padding-left: var(--x-pad-small);
+  padding-right: var(--x-pad-small);
+}
+.header-x-pad {
+  padding-left: var(--header-x-pad);
+  padding-right: var(--header-x-pad);
+}

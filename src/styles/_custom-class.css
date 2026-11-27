@@ -1,0 +1,75 @@
+.menu-mobile {
+  transition: left 0.5s ease;
+  left: 100%;
+  width: 100%;
+  top: 0;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(20px);
+}
+
+.menu-mobile.active {
+  left: 0;
+}
+.below-header {
+  padding-top: var(--header-height);
+}
+
+.noise-background {
+  background-color: #fff8ef;
+  position: relative;
+  isolation: isolate;
+}
+
+.noise-background::after {
+  content: '';
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background-image: url('/assets/images/noise.png');
+  background-repeat: repeat;
+
+  mix-blend-mode: overlay;
+
+  z-index: -1;
+}
+
+.drifting-animation {
+  offset-path: path('M 25,25 C 0,0 0,75 25,25 C 65,0 65,65 25,25 Z');
+
+  animation: follow-path var(--duration, 12s) linear var(--delay, 0s) infinite;
+  offset-rotate: 0deg;
+
+  position: absolute;
+  offset-anchor: 50% 50%;
+}
+
+@keyframes follow-path {
+  to {
+    offset-distance: 100%;
+  }
+}
+.shadow-title {
+  -webkit-text-stroke: 7px #fff;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  filter: drop-shadow(0 3px 1px rgba(0, 0, 0, 0.2));
+}
+.shadow-title-red {
+  -webkit-text-stroke: 20px #fff;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  filter: drop-shadow(0 3px 1px rgba(255, 0, 0, 0.2));
+}
+.default-font {
+  font-family:
+    ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+    'Segoe UI Symbol', 'Noto Color Emoji';
+}
+.animate-section {
+  backface-visibility: hidden;
+  will-change: transform, opacity;
+}
